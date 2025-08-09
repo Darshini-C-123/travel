@@ -1,0 +1,38 @@
+/* Add this in App.css */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+div {
+  margin: 0 auto;
+  max-width: 600px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+h1 {
+  color: #333;
+}
+label {
+  display: block;
+  margin: 10px 0 5px;
+}
+input {
+  margin-bottom: 15px;
+  padding: 8px;
+  width: calc(100% - 16px);
+}
+button {
+  padding: 10px 15px;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #0056b3;
+}
